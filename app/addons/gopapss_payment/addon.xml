@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<addon scheme="3.0">
+    <id>gopapss_payment</id>
+    <version>1.0</version>
+    <priority>100</priority>
+    <status>active</status>
+    <default_language>en</default_language>
+    <name>GoPapss Payment Gateway</name>
+    <description>Adds GoPapss as a payment method in CS-Cart. Developed by Oakwood Advansio - www.oakwoodadvansio.com</description>
+    <emails/>
+    <queries/>
+    <functions>
+        <item for="install">fn_gopapss_payment_install</item>
+        <item for="uninstall">fn_gopapss_payment_uninstall</item>
+    </functions>
+    <settings/>
+</addon>

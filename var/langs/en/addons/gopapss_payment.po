@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: tygh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+
+msgctxt "Addons::name::gopapss_payment"
+msgid "GoPapss Payment Gateway"
+msgstr "GoPapss Payment Gateway"
+
+msgctxt "Addons::description::gopapss_payment"
+msgid "Accept payments through the GoPapss payment gateway. Developed by Oakwood Advansio - www.oakwoodadvansio.com"
+msgstr "Accept payments through the GoPapss payment gateway. Developed by Oakwood Advansio - www.oakwoodadvansio.com"
+
+msgctxt "Languages::gopapss.mode"
+msgid "Mode"
+msgstr "Mode"
+
+msgctxt "Languages::gopapss.mode_tooltip"
+msgid "Select Test to use the sandbox environment. Select Live when you are ready to accept real payments."
+msgstr "Select Test to use the sandbox environment. Select Live when you are ready to accept real payments."
+
+msgctxt "Languages::gopapss.mode_test"
+msgid "Test (Sandbox)"
+msgstr "Test (Sandbox)"
+
+msgctxt "Languages::gopapss.mode_live"
+msgid "Live"
+msgstr "Live"
+
+msgctxt "Languages::gopapss.api_key"
+msgid "API Key"
+msgstr "API Key"
+
+msgctxt "Languages::gopapss.api_key_tooltip"
+msgid "Enter the API key provided by GoPapss."
+msgstr "Enter the API key provided by GoPapss."
+
+msgctxt "Languages::gopapss.api_key_placeholder"
+msgid "Enter your GoPapss API key"
+msgstr "Enter your GoPapss API key"
+
+msgctxt "Languages::gopapss.secret_key"
+msgid "Secret Key"
+msgstr "Secret Key"
+
+msgctxt "Languages::gopapss.secret_key_tooltip"
+msgid "Enter the secret key provided by GoPapss."
+msgstr "Enter the secret key provided by GoPapss."
+
+msgctxt "Languages::gopapss.secret_key_placeholder"
+msgid "Enter your GoPapss secret key"
+msgstr "Enter your GoPapss secret key"
+
+msgctxt "Languages::gopapss.payment_failed"
+msgid "Payment could not be processed. Please try again or use a different payment method."
+msgstr "Payment could not be processed. Please try again or use a different payment method."
+
+msgctxt "Languages::gopapss.error_missing_credentials"
+msgid "GoPapss API credentials are not configured. Please enter your API key and secret key in the payment method settings."
+msgstr "GoPapss API credentials are not configured. Please enter your API key and secret key in the payment method settings."
+
+msgctxt "Languages::gopapss.error_api_not_configured"
+msgid "GoPapss API endpoints are not configured. Please contact your developer."
+msgstr "GoPapss API endpoints are not configured. Please contact your developer."
